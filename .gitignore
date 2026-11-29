@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Secrets: never commit
+.env
+.env.*
+!.env.example
+
+# Data (raw JSONL, PDFs): regenerate it, don't commit it, don't re-host PDFs
+data/*
+!data/.gitkeep
+
+# Private planning docs
+docs/build-guide.txt
+
+# Claude Code per-machine settings
+.claude/settings.local.json
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
