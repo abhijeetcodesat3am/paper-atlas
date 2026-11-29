@@ -6,6 +6,7 @@ fundamentals). I'm also teaching it on YouTube, one episode per stage. Shipping 
 Understanding every piece well enough to explain it on camera is the goal.
 
 - Full plan, episode by episode: `docs/build-guide.txt` (local only, not in git).
+- Simple step-by-step procedure (what + how for every step): `docs/STEPS.md`.
 - Where I am right now: `LEARNING.md`. **Read it at the start of every session** so you know the
   current episode and what I've struggled with.
 
