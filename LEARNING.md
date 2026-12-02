@@ -21,9 +21,9 @@ passing its follow-up questions.
 ## Ep 1 · Search 500 papers with 20 lines of NumPy · `ep01-numpy-search`
 
 ### Learn before building
-- [ ] Scalars, vectors, matrices and their shapes
-- [ ] Dot product, L1/L2 norm, normalisation
-- [ ] Cosine vs Euclidean vs dot product, and when they agree
+- [x] Scalars, vectors, matrices and their shapes
+- [x] Dot product, L1/L2 norm, normalisation
+- [x] Cosine vs Euclidean vs dot product, and when they agree
 - [ ] One-hot, bag of words, TF-IDF
 - [ ] Word2Vec idea → contextual → sentence embeddings
 - [ ] Brute-force nearest-neighbour cost, O(N·d)
